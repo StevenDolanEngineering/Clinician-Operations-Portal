@@ -4,7 +4,7 @@
 ![Landing Page Wireframe](./documents/wireframes/ClientPortalLandingPage.svg)
 
 ### 2. My Tasks Triage View
-![My Tasks Wireframe](./docs/wireframes/ClientPortalMyTasks.svg)
+![My Tasks Wireframe](./documents/wireframes/ClientPortalMyTasksPage.svg)
 
 ### 3. Clinical Documentation View
-![Documentation Wireframe](./docs/wireframes/ClientPortalDocumentationPage.svg)
+![Documentation Wireframe](./documents/wireframes/ClientPortalDocumentationPage.svg)
